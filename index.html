@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — Customers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root { --primary:#0B5FFF; --muted:#6B7280; --dark:#111827; --bg:#ffffff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter; background:#f9fafb; color:var(--dark); }
+
+```
+/* HEADER */
+header { background:#fff; padding:18px 28px; border-bottom:1px solid #e5e7eb; display:flex; justify-content:space-between; align-items:center; }
+.brand { display:flex; align-items:center; gap:12px; }
+.brand .icon { width:36px; height:48px; background:var(--dark); border-radius:8px; }
+.brand-title { font-family:Poppins; font-size:20px; font-weight:600; }
+.brand-title .blue{ color:var(--primary);} .brand-title .gray{ color:var(--muted); font-size:14px; margin-left:6px; }
+
+/* LAYOUT */
+.container { display:flex; }
+
+/* SIDEBAR */
+.sidebar { width:260px; background:#fff; height:100vh; border-right:1px solid #e5e7eb; padding:24px 0; }
+.menu a { display:block; padding:14px 28px; color:var(--dark); text-decoration:none; font-size:15px; }
+.menu a.active { background:#eef4ff; color:var(--primary); font-weight:600; }
+
+/* MAIN */
+main { flex:1; padding:32px; }
+h1 { font-family:Poppins; font-size:26px; margin-bottom:18px; }
+
+/* TABLE */
+table { width:100%; border-collapse:collapse; background:#fff; border-radius:14px; overflow:hidden; border:1px solid #e5e7eb; }
+th, td { padding:16px; font-size:15px; border-bottom:1px solid #e5e7eb; }
+th { background:#f3f6fb; text-align:left; font-weight:600; }
+tr:last-child td { border-bottom:none; }
+.status { padding:6px 12px; border-radius:8px; font-size:13px; font-weight:600; }
+.active-status { background:#e6f4ff; color:#0B5FFF; }
+
+.view-btn { color:var(--primary); font-weight:600; text-decoration:none; }
+
+/* SEARCH BAR */
+.searchbar { margin-bottom:20px; }
+.searchbar input { width:100%; padding:14px; border:1px solid #d1d5db; border-radius:12px; font-size:15px; }
+```
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="icon"></div>
+      <div class="brand-title">mngti <span class="blue">apple</span> <span class="gray">ke</span></div>
+    </div>
+    <div>Admin Dashboard</div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <nav class="menu">
+        <a href="#">Dashboard</a>
+        <a href="#">Products</a>
+        <a href="#">Orders</a>
+        <a href="#" class="active">Customers</a>
+        <a href="#">Payments</a>
+        <a href="#">Settings</a>
+      </nav>
+    </aside>
+
+```
+<main>
+  <h1>Customers</h1>
+
+  <div class="searchbar">
+    <input type="text" placeholder="Search customers by name or phone" />
+  </div>
+
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Phone</th>
+      <th>Total Orders</th>
+      <th>Status</th>
+      <th></th>
+    </tr>
+    <tr>
+      <td>John Doe</td>
+      <td>0799 300 556</td>
+      <td>5</td>
+      <td><span class="status active-status">Active</span></td>
+      <td><a href="#" class="view-btn">View</a></td>
+    </tr>
+    <tr>
+      <td>Mary Wanjiku</td>
+      <td>0701 555 120</td>
+      <td>2</td>
+      <td><span class="status active-status">Active</span></td>
+      <td><a href="#" class="view-btn">View</a></td>
+    </tr>
+    <tr>
+      <td>Kevin Mugo</td>
+      <td>0722 111 443</td>
+      <td>1</td>
+      <td><span class="status active-status">Active</span></td>
+      <td><a href="#" class="view-btn">View</a></td>
+    </tr>
+  </table>
+</main>
+```
+
+  </div>
+</body>
+</html>
